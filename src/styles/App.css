@@ -1,0 +1,257 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:"Poppins",sans-serif;
+
+    background:linear-gradient(135deg,#020617,#0f172a,#1e293b);
+
+    color:#fff;
+
+    overflow-x:hidden;
+
+    position:relative;
+
+    line-height:1.7;
+
+    padding-top:80px;
+
+}
+
+/* ===========================
+   BACKGROUND GLOW
+=========================== */
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    top:-250px;
+
+    left:-250px;
+
+    width:500px;
+
+    height:500px;
+
+    background:#2563eb;
+
+    opacity:.18;
+
+    filter:blur(150px);
+
+    animation:blob1 12s infinite alternate;
+
+    z-index:-2;
+
+}
+
+body::after{
+
+    content:"";
+
+    position:fixed;
+
+    bottom:-250px;
+
+    right:-250px;
+
+    width:500px;
+
+    height:500px;
+
+    background:#38bdf8;
+
+    opacity:.15;
+
+    filter:blur(150px);
+
+    animation:blob2 12s infinite alternate;
+
+    z-index:-2;
+
+}
+
+@keyframes blob1{
+
+    from{
+        transform:translate(0,0);
+    }
+
+    to{
+        transform:translate(200px,120px);
+    }
+
+}
+
+@keyframes blob2{
+
+    from{
+        transform:translate(0,0);
+    }
+
+    to{
+        transform:translate(-200px,-120px);
+    }
+
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+/* ===========================
+   TYPOGRAPHY
+=========================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+
+    color:#fff;
+
+    font-weight:700;
+
+}
+
+p{
+
+    color:#cbd5e1;
+
+}
+
+section{
+
+    padding:100px 0;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+/* ===========================
+   LINKS
+=========================== */
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.btn-primary,
+.btn-secondary{
+
+    transition:.35s ease;
+
+}
+
+.btn-primary:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 35px rgba(37,99,235,.45);
+
+}
+
+.btn-secondary:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 35px rgba(56,189,248,.45);
+
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#020617;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563eb;
+
+    border-radius:50px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#38bdf8;
+
+}
+
+/* ===========================
+   SELECTION
+=========================== */
+
+::selection{
+
+    background:#2563eb;
+
+    color:#fff;
+
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
